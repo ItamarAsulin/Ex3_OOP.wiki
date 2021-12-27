@@ -1,14 +1,14 @@
-Before we did this project, we had already done it in Java
+Before I did this project,I have done it in Java.
 
-You can see the java project here- https://github.com/ohad1s/Ex2_OOP.git
+You can see the Java project here- https://github.com/ohad1s/Ex2_OOP.git
 
-Now we can compare our runtimes between the 2 projects:
+below is the runtime comparison between the 2 projects:
 
-We compaerd the projects between 4 different graphs on 4 different algorithms (Load, Save, Center, TSP)
+I compared the projects between 4 different graphs with 4 different algorithms (Load, Save, Center, TSP)
 
 (TSP runtime measured on all the vertices of the graph)
 
-(Computer specifications: Lenovo V14-IIL, Intel Core i5-1035G, Windows 10 Pro 64 4GB- 16GB memory card)
+(Computer specifications: Lenovo V14-IIL, Intel Core i5-1035G, Windows 10 Pro 64 16GB memory card)
 
 Graph G1:
 
