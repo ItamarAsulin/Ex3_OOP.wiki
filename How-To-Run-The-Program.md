@@ -8,4 +8,6 @@ In order to run main.py, simply enter the src directory, open cmd through src pa
 
 In order to run drawGraph.py, enter the src directory, open cmd through src path and run the following command: python3 drawGraph.py <grap_json_file>
 
-For both files, the following windows should pop up with the relevant graph. Please notice that with the main.py executable, four graph will open one after the other.
+For both files, the following windoww should pop up with the relevant graph. Please notice that with the main.py executable, four graph will open one after the other.
+
+![image](https://user-images.githubusercontent.com/78217803/147487555-fb8c15d2-ff61-4f2b-9c04-f43142294b14.png)
