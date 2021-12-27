@@ -8,6 +8,8 @@ We compaerd the projects between 4 different graphs on 4 different algorithms (L
 
 (TSP runtime measured on all the vertices of the graph)
 
+(Computer specifications: Lenovo V14-IIL, Intel Core i5-1035G, Windows 10 Pro 64 4GB- 16GB memory card)
+
 Graph G1:
 
 ![image](https://user-images.githubusercontent.com/92723105/147480883-2abcc40f-96ab-478b-ae6f-5997aad8ead9.png)
